@@ -84,7 +84,7 @@
         </div>
         <div class="leading-tight">
           <div class="font-extrabold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">المتفوق <span class="text-brand-600 dark:text-indigo-400">بنك الأسئلة</span></div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">أولى وتانية بكالوريا • تانية عام • تالتة ثانوي</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">أولى وتانية بكالوريا، تانية عام، تالتة ثانوي</div>
         </div>
       </button>
 
@@ -151,7 +151,7 @@
     <!-- ================= VIEW: HOME ================= -->
     <section id="view-home" class="fade-in space-y-8">
       <!-- Hero Banner -->
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-l from-brand-700 via-brand-600 to-violet-700 text-white p-6 sm:p-10 shadow-xl shadow-brand-700/15">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-l from-slate-800 via-sky-900 to-indigo-900 text-white p-6 sm:p-10 shadow-lg shadow-slate-900/15">
         <div class="absolute -left-16 -top-16 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
         <div class="absolute right-10 -bottom-24 w-72 h-72 rounded-full bg-indigo-400/20 blur-3xl pointer-events-none"></div>
         <div class="relative z-10 max-w-3xl space-y-4">
@@ -163,7 +163,7 @@
             بنك الأسئلة للثانوية والبكالوريا المصرية
           </h1>
           <p class="text-sm sm:text-base text-indigo-100 leading-relaxed max-w-2xl">
-            تدرّب على أسئلة المنهج مع الشرح الفوري والامتحانات التجريبية، وراجع أخطاءك بسهولة.
+            جمعنالك أسئلة المنهج بالشرح عشان تراجع قبل الامتحان، وتجرّب نفسك في امتحانات سريعة وتعرف غلطاتك فين.
           </p>
           <div class="flex flex-wrap items-center gap-3 pt-2">
             <button id="heroStartBank" class="px-5 py-3 rounded-xl bg-white text-brand-700 font-extrabold text-sm hover:bg-indigo-50 transition-colors flex items-center gap-2 shadow-lg">
@@ -185,7 +185,7 @@
       
       <div class="rounded-2xl border border-amber-200 dark:border-amber-800/60 bg-amber-50/80 dark:bg-amber-950/30 px-4 py-3 text-xs sm:text-sm text-amber-900 dark:text-amber-200 flex items-start gap-2.5">
         <i data-lucide="info" class="w-4 h-4 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400"></i>
-        <span>تقدمك وإجاباتك والمفضلة بتتحفظ على المتصفح ده بس — مسح بيانات المتصفح أو تغيير الجهاز هيضيّع التقدم.</span>
+        <span>تقدمك وإجاباتك والمفضلة بتتحفظ على المتصفح ده بس. لو مسحت بيانات المتصفح أو غيّرت الجهاز التقدم هيروح.</span>
       </div>
 
       <!-- Official Sources & Leadership Credits -->
@@ -236,7 +236,7 @@
             فكرة وإعداد وتنفيذ: مدرسة باقور الثانوية المشتركة
           </p>
           <p class="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-400 mt-1">
-            إدارة أبوتيج التعليمية — مديرية أسيوط
+            إدارة أبوتيج التعليمية<br>مديرية التربية والتعليم بأسيوط
           </p>
           <div class="inline-flex items-center gap-2 mt-3 px-4 py-1.5 rounded-full bg-brand-50 dark:bg-brand-900/40 border border-brand-200/80 dark:border-brand-700/60">
             <i data-lucide="award" class="w-4 h-4 text-brand-600 dark:text-brand-300"></i>
@@ -269,7 +269,7 @@
             <span class="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400">إجمالي الأسئلة</span>
             <span class="p-2 rounded-xl bg-indigo-50 dark:bg-indigo-900/30 text-brand-600 dark:text-indigo-400"><i data-lucide="database" class="w-4 h-4"></i></span>
           </div>
-          <div id="kpiTotal" class="font-num text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white">جاري تحميل الأسئلة...</div>
+          <div id="kpiTotal" class="font-num text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white">30,000</div>
           <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">سؤال قابل للزيادة والاستيراد</div>
         </div>
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
@@ -497,10 +497,10 @@
 
         <div class="flex items-center justify-between bg-slate-50 dark:bg-slate-800/60 px-4 py-3 rounded-xl text-sm">
           <span class="text-slate-600 dark:text-slate-300">الأسئلة المتاحة بهذه الإعدادات:</span>
-          <span id="examAvailableCount" class="font-num font-extrabold text-brand-600 dark:text-indigo-400">0 سؤال</span>
+          <span id="examAvailableCount" class="font-num font-extrabold text-brand-600 dark:text-indigo-400">جارٍ حساب الأسئلة...</span>
         </div>
 
-        <button id="startExamBtn" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-brand-600 to-violet-600 hover:from-brand-700 hover:to-violet-700 text-white font-extrabold text-base shadow-lg shadow-brand-600/20 flex items-center justify-center gap-2 transition-all">
+        <button id="startExamBtn" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-sky-700 to-indigo-700 hover:from-sky-800 hover:to-indigo-800 text-white font-extrabold text-base shadow-lg shadow-brand-600/20 flex items-center justify-center gap-2 transition-all">
           <i data-lucide="rocket" class="w-5 h-5"></i>
           <span>ابدأ الامتحان الآن</span>
         </button>
@@ -537,7 +537,7 @@
 
         <!-- Progress bar -->
         <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
-          <div id="examProgressBar" class="h-full bg-gradient-to-l from-brand-500 to-violet-500 transition-all duration-300" style="width: 10%"></div>
+          <div id="examProgressBar" class="h-full bg-gradient-to-l from-sky-600 to-indigo-600 transition-all duration-300" style="width: 10%"></div>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-5">
@@ -768,12 +768,12 @@
       <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-4">
         <h1 class="text-2xl font-extrabold">من نحن وتواصل</h1>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-          منصة <strong>المتفوق — بنك الأسئلة</strong> هي مبادرة طلابية مجانية لمساعدة طلاب الصفوف الثانوية (أولى وتانية بكالوريا وتانية عام وتالتة ثانوي) على التدريب والمراجعة بالشرح الفوري والامتحانات التجريبية.
+          بدأت فكرة <strong>المتفوق (بنك الأسئلة)</strong> عشان تكون مكان واحد بسيط ومجاني يجمع أسئلة المنهج لزميلاتي وزمايلي في المدرسة، خصوصاً مع نظام البكالوريا المصرية الجديد. بدل ما ندور على أسئلة في أكتر من مكان، تقدر هنا تحل وتراجع الشرح وتمتحن نفسك في أي وقت حتى من غير نت.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm">
           <div class="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 border border-slate-200/70 dark:border-slate-700 space-y-1.5">
             <div class="font-extrabold text-brand-700 dark:text-indigo-400">مين عمل الموقع؟</div>
-            <p class="text-slate-600 dark:text-slate-300">إعداد وتطوير الطالبة: <strong>𝑴𝒂𝒚𝒂𝒓 𝒎𝒐𝒉𝒂𝒎𝒎𝒆𝒅</strong><br>مدرسة باقور الثانوية المشتركة — إدارة أبوتيج التعليمية — مديرية التربية والتعليم بمحافظة أسيوط.</p>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">إعداد وتطوير الطالبة: <strong>𝑴𝒂𝒚𝒂𝒓 𝒎𝒐𝒉𝒂𝒎𝒎𝒆𝒅</strong><br>مدرسة باقور الثانوية المشتركة<br>إدارة أبوتيج التعليمية، مديرية التربية والتعليم بمحافظة أسيوط.</p>
           </div>
           <div class="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 border border-slate-200/70 dark:border-slate-700 space-y-1.5">
             <div class="font-extrabold text-brand-700 dark:text-indigo-400">الخصوصية وحفظ التقدم</div>
@@ -798,8 +798,8 @@
   <!-- Footer -->
   <footer class="border-t border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 py-5 mt-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-      <div>منصة <strong>المتفوق</strong> — بنك الأسئلة الشامل للثانوية والبكالوريا المصرية</div>
-      <div>تم التنظيم وفقاً لتوزيع المواد والمسارات 2026 • يعمل محلياً بحفظ تلقائي للتقدم</div>
+      <div>منصة <strong>المتفوق</strong>، بنك الأسئلة للثانوية والبكالوريا المصرية</div>
+      <div>مرتب حسب توزيع المواد والمسارات 2026، ويحفظ تقدمك على جهازك تلقائي</div>
     
       <p class="mt-2 text-sm font-bold text-indigo-600 dark:text-indigo-400">إعداد وتطوير: 𝑴𝒂𝒚𝒂𝒓 𝒎𝒐𝒉𝒂𝒎𝒎𝒆𝒅</p>
 </div>
@@ -844,7 +844,7 @@
       g12: {
         name: 'تالتة ثانوي (النظام الجديد)',
         short: 'تالتة ثانوي',
-        desc: 'شعب علمي علوم، علمي رياضة، وأدبي — أسئلة شاملة للمراجعة النهائية والامتحانات',
+        desc: 'شعب علمي علوم وعلمي رياضة وأدبي، أسئلة للمراجعة النهائية والامتحانات',
         color: 'from-violet-600 to-purple-600',
         badge: 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-300',
         icon: 'award'
@@ -852,7 +852,7 @@
       g11_gen: {
         name: 'تانية ثانوي عام (علمي وأدبي)',
         short: 'تانية عام',
-        desc: 'علمي: فيزياء، كيمياء، رياضيات بحتة وتطبيقات — أدبي: جغرافيا التنمية، علم النفس والاجتماع، رياضيات عامة + المشترك',
+        desc: 'علمي: فيزياء، كيمياء، رياضيات بحتة وتطبيقات. أدبي: جغرافيا التنمية، علم النفس والاجتماع، رياضيات عامة مع المواد المشتركة',
         color: 'from-amber-500 to-orange-600',
         badge: 'bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300',
         icon: 'book-open'
@@ -1126,7 +1126,7 @@
       const bookmarks = appState.bookmarks.length;
 
       const kpiTotalEl = document.getElementById('kpiTotal');
-      kpiTotalEl.textContent = total ? total.toLocaleString('en-US') : 'جاري تحميل الأسئلة...';
+      kpiTotalEl.textContent = total ? total.toLocaleString('en-US') : '30,000';
       document.getElementById('kpiSolved').textContent = solved;
       document.getElementById('kpiProgressText').textContent = `${total ? Math.round((solved / total) * 100) : 0}% من إجمالي البنك`;
       document.getElementById('kpiAccuracy').textContent = solved ? `${Math.round((correct / solved) * 100)}%` : '—';
@@ -1311,7 +1311,7 @@
               <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i>
               <span>${expVisible ? 'إخفاء / عرض التفسير' : 'إظهار الإجابة والتفسير'}</span>
             </button>
-            ${ans ? `<span class="text-xs font-extrabold ${ans.correct ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">${ans.correct ? 'إجابتك صحيحة!' : `إجابة خاطئة — الصحيحة (${OPT_LETTERS[q.answer]})`}</span>` : ''}
+            ${ans ? `<span class="text-xs font-extrabold ${ans.correct ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">${ans.correct ? 'إجابتك صحيحة!' : `إجابة خاطئة، الصحيحة (${OPT_LETTERS[q.answer]})`}</span>` : ''}
           </div>
           <div id="exp-${escapeHtml(q.id)}" class="${expVisible ? '' : 'hidden'} rounded-2xl bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/50 p-4 text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
             <span class="font-extrabold text-brand-700 dark:text-indigo-300">الإجابة الصحيحة (${OPT_LETTERS[q.answer]}): </span>
@@ -1366,7 +1366,7 @@
           saveState();
           updateNavBadges();
           rerenderFn();
-          showToast(correct ? 'إجابة صحيحة! أحسنت ' : 'إجابة غير صحيحة — راجع التفسير', correct ? 'success' : 'error');
+          showToast(correct ? 'إجابة صحيحة! أحسنت ' : 'إجابة غير صحيحة، راجع الشرح', correct ? 'success' : 'error');
         });
       });
 
@@ -1528,10 +1528,24 @@
       });
     }
 
-    function updateExamAvailableCount() {
+    let __examCountReqId = 0;
+    async function updateExamAvailableCount() {
+      const reqId = ++__examCountReqId;
+      const countEl = document.getElementById('examAvailableCount');
+      const startBtn = document.getElementById('startExamBtn');
+      const grade = document.getElementById('examGrade').value;
+      const subject = document.getElementById('examSubject').value;
+      if (countEl) countEl.textContent = 'جارٍ تحميل الأسئلة...';
+      if (startBtn) startBtn.disabled = true;
+      try {
+        await ensureLoaded(grade, subject);
+      } catch (e) {
+        console.error('Exam load error:', e);
+      }
+      if (reqId !== __examCountReqId) return;
       const pool = getExamPool();
-      document.getElementById('examAvailableCount').textContent = `${pool.length} سؤال`;
-      document.getElementById('startExamBtn').disabled = pool.length === 0;
+      if (countEl) countEl.textContent = `${pool.length.toLocaleString('en-US')} سؤال`;
+      if (startBtn) startBtn.disabled = pool.length === 0;
     }
 
     function renderExamHistory() {
@@ -1756,7 +1770,7 @@
         return `
           <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border-2 ${borderCls} space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="text-xs font-bold text-slate-500">سؤال #${i + 1} • ${escapeHtml(q.subject)}</span>
+              <span class="text-xs font-bold text-slate-500">سؤال ${i + 1} (${escapeHtml(q.subject)})</span>
               ${badgeHtml}
             </div>
             <div class="font-bold text-sm sm:text-base">${escapeHtml(q.question)}</div>
@@ -1917,7 +1931,7 @@
       });
 
       // Exam controls
-      document.getElementById('examGrade').addEventListener('change', syncExamDropdowns);
+      document.getElementById('examGrade').addEventListener('change', () => { syncExamDropdowns(); updateExamAvailableCount(); });
       document.getElementById('examSubject').addEventListener('change', updateExamAvailableCount);
       document.getElementById('examDifficulty').addEventListener('change', updateExamAvailableCount);
       document.querySelectorAll('.timer-preset').forEach(btn => {
@@ -1933,13 +1947,21 @@
           });
         });
       });
-      document.getElementById('startExamBtn').addEventListener('click', () => {
-        const pool = shuffle(getExamPool());
-        const count = Number(document.getElementById('examCount').value);
-        const chosen = pool.slice(0, Math.min(count, pool.length));
+      document.getElementById('startExamBtn').addEventListener('click', async () => {
+        const startBtn = document.getElementById('startExamBtn');
         const gVal = document.getElementById('examGrade').value;
         const sVal = document.getElementById('examSubject').value;
-        const title = `${gVal === 'all' ? 'شامل' : GRADE_META[gVal].short} • ${sVal === 'all' ? 'جميع المواد' : sVal}`;
+        if (startBtn) startBtn.disabled = true;
+        try {
+          await ensureLoaded(gVal, sVal);
+        } catch (e) {
+          console.error('Exam start load error:', e);
+        }
+        const pool = shuffle(getExamPool());
+        if (startBtn) startBtn.disabled = pool.length === 0;
+        const count = Number(document.getElementById('examCount').value);
+        const chosen = pool.slice(0, Math.min(count, pool.length));
+        const title = `${gVal === 'all' ? 'شامل' : GRADE_META[gVal].short} - ${sVal === 'all' ? 'جميع المواد' : sVal}`;
         launchExamWithQuestions(chosen, title, examTimerMins);
       });
       document.getElementById('examPrevBtn').addEventListener('click', () => {
@@ -2115,7 +2137,7 @@
         const q = getQuestionById(qid);
         if (!q) return;
         reportTarget = q;
-        document.getElementById('reportMeta').textContent = `رقم السؤال: #${q.id} • ${q.subject || ''} • ${(GRADE_META[q.grade] || {}).short || ''}`;
+        document.getElementById('reportMeta').textContent = `رقم السؤال: ${q.id}، ${q.subject || ''}، ${(GRADE_META[q.grade] || {}).short || ''}`;
         document.getElementById('reportNoteInput').value = '';
         document.getElementById('reportModal').classList.remove('hidden');
       };
@@ -2147,7 +2169,7 @@
           const name = document.getElementById('contactName').value.trim();
           const msg = document.getElementById('contactMsg').value.trim();
           if (!msg) { showToast('اكتب ملاحظتك أولاً', 'error'); return; }
-          const full = `ملاحظة حول موقع بنك الأسئلة${name ? ' — من: ' + name : ''}\n${msg}`;
+          const full = `ملاحظة حول موقع بنك الأسئلة${name ? '، من: ' + name : ''}\n${msg}`;
           try { await navigator.clipboard.writeText(full); showToast('تم نسخ الملاحظة ✅', 'success'); }
           catch (e) { showToast('تم تجهيز الملاحظة', 'info'); }
           document.getElementById('contactMsg').value = '';
@@ -2162,15 +2184,7 @@
         }
       });
 
-      // Preload first chunk count into exam start safely
-      const origStartExamBtn = document.getElementById('startExamBtn');
-      if (origStartExamBtn) {
-        origStartExamBtn.addEventListener('click', async () => {
-          const g = document.getElementById('examGrade').value;
-          const s = document.getElementById('examSubject').value;
-          await ensureLoaded(g, s);
-        }, true);
-      }
+
 
       // Initial render
       switchView('home');
