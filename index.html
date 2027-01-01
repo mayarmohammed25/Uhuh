@@ -1093,7 +1093,7 @@
 
       if (view === 'home') renderHome();
       if (view === 'bank') { syncBankDropdowns(); renderBank(); }
-      if (view === 'exam') { syncExamDropdowns(); renderExamHistory(); updateExamAvailableCount(); }
+      if (view === 'exam') { syncExamDropdowns(); renderExamHistory(); if (!window.__launchingExam) updateExamAvailableCount(); }
       if (view === 'review') renderReview();
       if (view === 'manage') {
         document.getElementById('customQuestionsCount').textContent = appState.customQuestions.length;
@@ -1501,18 +1501,23 @@
 
     function syncExamDropdowns() {
       const m = getManifest();
-      const grade = document.getElementById('examGrade').value;
+      const gradeEl = document.getElementById('examGrade');
+      const grade = gradeEl ? gradeEl.value : 'all';
       const trackSel = document.getElementById('examTrack');
       const subjSel = document.getElementById('examSubject');
-      const prevTrack = trackSel.value;
-      const prevSubj = subjSel.value;
       const gChunks = (m.chunks || []).filter(c => grade === 'all' || c.grade === grade);
-      const tracks = Array.from(new Set(gChunks.flatMap(c => c.tracks || []))).sort();
-      const subjects = Array.from(new Set(gChunks.map(c => c.subject))).sort();
-      trackSel.innerHTML = `<option value="all">جميع المسارات والشعب</option>` + tracks.map(t => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join('');
-      if (tracks.includes(prevTrack)) trackSel.value = prevTrack;
-      subjSel.innerHTML = `<option value="all">جميع المواد</option>` + subjects.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
-      if (subjects.includes(prevSubj)) subjSel.value = prevSubj;
+      if (trackSel) {
+        const prevTrack = trackSel.value;
+        const tracks = Array.from(new Set(gChunks.flatMap(c => c.tracks || []))).sort();
+        trackSel.innerHTML = `<option value="all">جميع المسارات والشعب</option>` + tracks.map(t => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join('');
+        if (tracks.includes(prevTrack)) trackSel.value = prevTrack;
+      }
+      if (subjSel) {
+        const prevSubj = subjSel.value;
+        const subjects = Array.from(new Set(gChunks.map(c => c.subject))).sort();
+        subjSel.innerHTML = `<option value="all">شامل جميع المواد</option>` + subjects.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
+        if (subjects.includes(prevSubj)) subjSel.value = prevSubj;
+      }
     }
 
     function getExamPool() {
@@ -1611,7 +1616,9 @@
         timerBadge.classList.add('hidden');
       }
 
+      window.__launchingExam = true;
       switchView('exam');
+      window.__launchingExam = false;
       showExamSubView('runner');
       renderExamQuestion();
       refreshIcons();
