@@ -1,0 +1,27 @@
+{
+  "name": "المتفوق — بنك الأسئلة للثانوية والبكالوريا",
+  "short_name": "المتفوق",
+  "description": "بنك أسئلة تفاعلي مجاني لطلاب أولى وتانية بكالوريا وتانية عام وتالتة ثانوي مع الشرح والامتحانات التجريبية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
